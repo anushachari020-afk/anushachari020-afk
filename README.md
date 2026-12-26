@@ -1,5 +1,9 @@
 
 <div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B00,100:00FF41&height=180&section=header&text=ANUSHA.exe&fontSize=55&fontColor=00FF41&animation=fadeIn&fontAlignY=38&desc=INITIALIZING%20DEVELOPER%20PROFILE...&descAlignY=60&descSize=15"/>
+</div>
+
+<div align="center">
 
 # `> ANUSHA.exe`
 
