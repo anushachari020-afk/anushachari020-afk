@@ -36,7 +36,6 @@ Status: Building & Learning...
 |---|---|
 | Hotel Bill Generator | Automated hotel billing |
 | Garments Billing System | Clothing store billing |
-| ATM Simulation | Basic banking simulation |
 
 ## `> CURRENT_MISSION`
 
