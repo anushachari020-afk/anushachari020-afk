@@ -1,56 +1,70 @@
+
 <div align="center">
 
-# `> HELLO_WORLD.exe`
+# `> ANUSHA.exe`
 
-### ANUSHA P | ASPIRING SOFTWARE DEVELOPER
+### `INITIALIZING DEVELOPER PROFILE...`
 
-`Engineering Student` • `Problem Solver` • `Tech Enthusiast`
+**ANUSHA P**
+`ENGINEERING STUDENT | ASPIRING DEVELOPER`
 
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/anushachari020-afk)
+![Profile](https://img.shields.io/badge/STATUS-ONLINE-00FF41?style=for-the-badge&labelColor=000000)
 
 </div>
 
 ---
 
-## `> WHOAMI`
+## `01 // WHO AM I`
 
 ```bash
-Name: Anusha P
-Role: Engineering Student
-Location: Bengaluru, India
-Currently Learning: C | Python
-Interests: Software Development | AI | Technology
-Status: Building & Learning...
+> whoami
+
+Name       : Anusha P
+Role       : Engineering Student
+Location   : Bengaluru, India
+Interests  : Coding | Technology | Innovation
+Currently  : Learning and building projects
 ```
 
-## `> TECH_STACK`
+## `02 // TECH ARSENAL`
 
-![C](https://img.shields.io/badge/C-000000?style=flat-square&logo=c&logoColor=00FF41)
-![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=00FF41)
-![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=00FF41)
-![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=00FF41)
+<p align="center">
 
-## `> PROJECTS`
+![C](https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=00FF41)
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00FF41)
+![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=00FF41)
+![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FF41)
 
-| Project | Description |
-|---|---|
-| Hotel Bill Generator | Automated hotel billing |
-| Garments Billing System | Clothing store billing |
+</p>
 
-## `> CURRENT_MISSION`
+## `03 // DEPLOYED PROJECTS`
 
-- [x] Start my GitHub journey
-- [x] Build beginner projects
-- [ ] Explore Python development
+**[01] HOTEL BILL GENERATOR**
+
+`Automated Billing System`
+
+A project focused on generating hotel bills.
+
+**[02] GARMENTS BILLING SYSTEM**
+
+`Retail Billing System`
+
+A project focused on generating garments store bills.
+
+## `04 // CURRENT MISSIONS`
+
+- [x] First programming projects
+- [x] GitHub profile setup
+- [ ] Build more real-world applications
 - [ ] Participate in hackathons
-- [ ] Contribute to open source
+- [ ] Explore open source
 
 ---
 
 <div align="center">
 
-`SYSTEM STATUS: ONLINE`
+### `> SYSTEM STATUS: ONLINE`
 
-**BUILD. BREAK. DEBUG. REPEAT.**
+`THINK. CODE. BUILD. REPEAT.`
 
 </div>
