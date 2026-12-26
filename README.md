@@ -79,11 +79,9 @@ A project focused on generating garments store bills.
 
 </div>
 
-## `05 // GITHUB STATISTICS`
-
 <div align="center">
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=anushachari020-afk&show_icons=true&theme=chartreuse-dark&bg_color=000000&title_color=00FF41&icon_color=00FF41&text_color=FFFFFF&border_color=003B00"/>
+<img src="https://github-readme-stats.vercel.app/api?username=anushachari020-afk&show_icons=true&theme=chartreuse-dark" width="95%" />
 
 </div>
 
