@@ -1,7 +1,13 @@
 
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B00,100:00FF41&height=180&section=header&text=ANUSHA.exe&fontSize=55&fontColor=00FF41&animation=fadeIn&fontAlignY=38&desc=INITIALIZING%20DEVELOPER%20PROFILE...&descAlignY=60&descSize=15"/>
+  
 </div>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Engineering+Student;Aspiring+Software+Developer;Learning+%26+Building;Future+Tech+Innovator" />
+</div>
+
 
 <div align="center">
 
